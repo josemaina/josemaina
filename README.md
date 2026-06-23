@@ -31,7 +31,7 @@
 </td>
 <td width="62%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=josemaina&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&hide=issues" width="100%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=josemaina&show_icons=true&theme=radical&hide_border=true&count_private=true&hide=issues" width="100%"/>
 
 </td>
 </tr>
