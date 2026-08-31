@@ -21,12 +21,11 @@
 
 | | |
 |---|---|
-| 🎓 **Status** | Fresh CS Graduate |
 | 📍 **Based in** | Nairobi, Kenya |
-| 💼 **Looking for** | Full-time · Freelance |
+| 💼 **Looking for** | Internship · Full-time · Freelance |
 | 🧠 **Specialty** | Full-stack + AI/ML |
 | 📈 **Daily habit** | Code + commit, no excuses |
-| 🔗 **Portfolio** | _coming soon_ |
+| 🔗 **Portfolio** | _Available upon Request_ |
 
 </td>
 <td width="62%" valign="top">
